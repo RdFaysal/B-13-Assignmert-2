@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Assignment-2 TachWave </title>
+       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body class="font-['Inter']">
+    <nav class="bg-[#1A0B2E] border-b border-[#241637]">
+      <div class="max-w-[1160px] flex justify-between items-center mx-auto text-white py-3 ">
+          <h2 class="text-2xl font-bold">Tech<span class="text-transparent bg-clip-text bg-gradient-to-r from-[#FB6741] to-[#DB489F]">Wave </span> </h2>
+        <ul class="hidden sm:flex gap-4">
+            <li> <a href="#"> About </a> </li>
+            <li> <a href="#"> Episodes </a> </li>
+            <li> <a href="#"> Host </a> </li>
+        </ul>
+        <img class="block sm:hidden" src="./images/hamburger-menu.png" alt="">
+        <button class="hidden sm:flex font-medium py-2 px-5 rounded-3xl  bg-[linear-gradient(47deg,#F7E93F,#FB09B4,#9100F8)]"> Subscribe <img class="ml-1" src="images/ArrowRight.png" alt=""></button>
+      </div>
+    
+    </nav>
+   <header class="relative">
+
+
+  <div class="relative pt-24 pb-16 sm:pt-48 sm:pb-32 bg-[url('./images/hero-bg.png')] bg-cover bg-center bg-no-repeat">
+    <div class="absolute inset-0 bg-gradient-to-b from-[#1A0B2E]/80 via-[#171345]/60 to-[#1A0B2E]/80"></div>
+
+    <div class="relative z-10 w-full max-w-[300px] mx-auto h-[300px]">
+      <img class="w-full animate-pulse" src="./images/hero-circle.png" alt="Hero Circle">
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-16 sm:w-24 sm:h-24">
+        <img class="w-full h-full animate-bounce " src="./images/microphone.png" alt="Microphone">
+      </div>
+      <h4 class="absolute top-2 left-[240px] -translate-x-1/2 rounded-2xl py-1 px-3 bg-[#00FF88] font-bold text-sm">
+        NEW
+      </h4>
+
+    </div>
+    <div class="relative z-10 flex flex-col items-center text-center px-4 sm:px-8 pt-6 sm:pt-10">
+      <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-white">TechWave</h2>
+      <p class="text-[#A59FC0] mt-2 sm:mt-4 max-w-[600px] text-sm sm:text-[#A59FC0]">
+        Your daily dose of tech insights, productivity hacks, and personal growth
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mt-4 w-full max-w-[500px]">
+
+        <button class="flex items-center justify-center w-full sm:w-auto max-w-[250px] py-2 px-4 rounded-3xl bg-[linear-gradient(47deg,#F7E93F,#FB09B4,#9100F8)] text-white font-medium
+         hover:opacity-90 transition">
+          <img class="mr-3 h-5 w-5" src="./images/spotify.png" alt="Spotify">
+          Listen On Spotify
+        </button>
+        <button class="flex items-center justify-center w-full sm:w-auto max-w-[200px] py-2 px-4 rounded-3xl text-[#0C8760] border border-[#0C8760] font-medium hover:bg-[#0C8760]/10 transition">
+          <img class="h-5 w-5 mr-2" src="./images/message.png" alt="Subscribe">
+          Subscribe
+        </button>
+
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<main>
+    <section class="bg-[#1A0B2E]">
+      <div class="max-w-[1160px] mx-auto">
+          <div class="flex justify-center">
+           <div class="">
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-white text-center"> About The Podcast </h2>
+                <p class="text-[#A59FC0] text-center mt-2 sm:mt-6 max-w-[600px] text-sm sm:text-[#A59FC0]"> TechWave is your go-to podcast for staying ahead in the fast-paced world of technology.We break down complex topics into digestible insights, explore productivity strategies that actually work,and share stories of personal growth from industry leaders.
+            </p>
+            <p class="text-[#A59FC0] text-center mt-2 sm:mt-6 max-w-[650px] text-sm sm:text-[#A59FC0]">Join thousands of young professionals and tech enthusiasts who start their day with TechWave. </p>
+           </div>
+        </div>
+        <hr class="mt-12 border-1 border-[#241637]">
+        <div class="grid grid-cols-4 md:grid-cols-4 gap-20 pt-[60px] pb-[150px]">
+            <div class="flex text-center">
+               <div>
+                 <h3 class="text-[#00FF88] text-xl sm:text-3xl font-bold text-center"> 150K+ </h3>
+                <p class="text-[#A59FC0] text-sm mt-3">Monthly Listeners</p>
+               </div>
+            </div>
+            <div class="flex text-center">
+                <div>
+                    <h3 class="text-[#00FF88] text-xl sm:text-3xl font-bold"> 200+ </h3>
+                <p class="text-[#A59FC0] text-sm mt-3">Episodes Published</p>
+                </div>
+            </div>
+            <div class="flex text-center">
+               <div>
+                 <h3 class="text-[#00FF88] text-xl sm:text-3xl font-bold"> 4.9★ </h3>
+                <p class="text-[#A59FC0] text-sm mt-3 ">Average Rating</p>
+               </div>
+            </div>
+            <div class="flex text-center">
+               <div>
+                 <h3 class="text-[#00FF88] text-xl sm:text-3xl font-bold"> 50+ </h3>
+                <p class="text-[#A59FC0] text-sm mt-3">INDUSTRY EXPERTS</p>
+               </div>
+            </div>
+        </div>
+      </div>
+    </section>
+</main>
+
+</body>
+</html>
