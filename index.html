@@ -11,7 +11,7 @@
 </head>
 <body class="font-['Inter']">
     <nav class="bg-[#1A0B2E] border-b border-[#241637]">
-      <div class="max-w-[1160px] flex justify-between items-center mx-auto text-white py-3 ">
+      <div class="max-w-[1160px] flex justify-between items-center mx-auto text-white py-3 px-4">
           <h2 class="text-2xl font-bold">Tech<span class="text-transparent bg-clip-text bg-gradient-to-r from-[#FB6741] to-[#DB489F]">Wave </span> </h2>
         <ul class="hidden sm:flex gap-4">
             <li> <a href="#"> About </a> </li>
@@ -19,7 +19,7 @@
             <li> <a href="#"> Host </a> </li>
         </ul>
         <img class="block sm:hidden" src="./images/hamburger-menu.png" alt="">
-        <button class="hidden sm:flex font-medium py-2 px-5 rounded-3xl  bg-[linear-gradient(47deg,#F7E93F,#FB09B4,#9100F8)]"> Subscribe <img class="ml-1" src="images/ArrowRight.png" alt=""></button>
+        <button class="hidden sm:flex font-medium py-2 px-5 rounded-3xl  bg-[linear-gradient(47deg,#F7E93F,#FB09B4,#9100F8)]"> Subscribe <img class="ml-1" src="./images/ArrowRight.png" alt=""></button>
       </div>
     
     </nav>
@@ -63,8 +63,9 @@
 </header>
 
 <main>
+  <!-- podcast section start  -->
     <section class="bg-[#1A0B2E]">
-      <div class="max-w-[1160px] mx-auto">
+      <div class="max-w-[1160px] mx-auto px-4">
           <div class="flex justify-center">
            <div class="">
                 <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-white text-center"> About The Podcast </h2>
@@ -285,9 +286,55 @@
     </div>
   </div>
 </section>
-
-
 </main>
+<!-- footer start  -->
+<footer class="bg-[url('./images/footer-bg.png')] bg-cover bg-center py-20">
+  <div class="max-w-[1160px] mx-auto px-4">
+
+    <h2 class="text-white text-3xl md:text-5xl font-bold text-center mb-4">
+      Tech<span class="text-transparent bg-clip-text bg-gradient-to-r
+       from-[#FB6741] to-[#DB489F]">Wave</span>
+    </h2>
+
+    <ul class="flex flex-col sm:flex-row justify-center items-center gap-6">
+      <li>
+        <a href="#" class="flex items-center gap-2 text-[#A59FC0] hover:text-white transition">
+          <img class="w-5 h-5" src="./images/spotify.png" alt="Spotify">
+          Spotify
+        </a>
+      </li>
+
+      <li>
+        <a href="#" class="flex items-center gap-2 text-[#A59FC0] hover:text-white transition">
+          <img class="w-5 h-5" src="./images/apple-podcast.png" alt="Apple Podcasts">
+          Apple Podcasts
+        </a>
+      </li>
+
+      <li>
+        <a href="#" class="flex items-center gap-2 text-[#A59FC0] hover:text-white transition">
+          <img class="w-5 h-5" src="./images/youtube-podcast.png" alt="YouTube">
+          YouTube
+        </a>
+      </li>
+
+      <li>
+        <a href="#" class="flex items-center gap-2 text-[#A59FC0] hover:text-white transition">
+          <img class="w-5 h-5" src="./images/twitter.png" alt="Twitter">
+          Twitter
+        </a>
+      </li>
+    </ul>
+
+    <p class="text-center text-sm text-[#756F89] mt-6">
+      &copy; 2026 TechWave Podcast. All rights reserved
+    </p>
+
+  </div>
+</footer>
+
+
+
 
 </body>
 </html>
